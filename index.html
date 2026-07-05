@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsh Sawant | Full Stack Engineer Portfolio</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Portfolio of Harsh Sawant - Professional Full Stack Engineer. Specializing in React, Node.js, databases, and AI-assisted workflows.">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Google Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- WebGL Fluid Background Shader Canvas -->
+    <canvas id="shader-canvas" class="webgl-background"></canvas>
+
+    <!-- Top Navigation Bar -->
+    <nav class="navbar navbar-expand-md fixed-top navbar-custom py-3">
+        <div class="container">
+            <a class="navbar-brand navbar-brand-custom" href="#home">HARSH.DEV</a>
+            <button class="navbar-toggler border-0 text-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-md-0 gap-md-4 align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom py-2" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom py-2" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom py-2" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom py-2" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-custom py-2" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-md-2 mt-3 mt-md-0">
+                        <a href="#contact" class="btn btn-primary-custom d-inline-flex align-items-center gap-2">
+                            Resume <span class="material-symbols-outlined fs-6">download</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="min-vh-screen d-flex align-items-center pt-5 position-relative">
+        <div class="container pt-5">
+            <div class="row align-items-center gy-5">
+                <div class="col-12 col-md-7 reveal-on-scroll revealed">
+                    <div class="hero-badge mb-4">
+                        <span class="pulse-dot"></span>
+                        <span>AVAILABLE FOR OPPORTUNITIES</span>
+                    </div>
+                    <h1 class="display-3 fw-bold text-white mb-3 text-gradient leading-tight">
+                        Harsh Mahadev <span class="text-primary-custom">Sawant</span>
+                    </h1>
+                    <p class="h3 text-secondary mb-4 font-mono-custom">
+                        Full Stack Developer | AI Enthusiast
+                    </p>
+                    <p class="lead text-on-surface-variant mb-5 max-w-xl">
+                        Motivated Full Stack Developer with expertise in HTML, CSS, JavaScript, React.js, Node.js, MySQL, PostgreSQL, and AI-assisted development tools. Let's create scalable digital solutions together.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#projects" class="btn btn-primary-custom d-flex align-items-center gap-2">
+                            View Projects <span class="material-symbols-outlined fs-6">arrow_forward</span>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary-custom d-flex align-items-center gap-2">
+                            Download Resume
+                        </a>
+                    </div>
+                </div>
+                <div class="col-12 col-md-5 d-none d-md-block reveal-on-scroll revealed">
+                    <div class="position-relative">
+                        <div class="glass-card p-3">
+                            <div class="project-img-container rounded-4">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmxxTeqOGQInmHB3ifK5Dgzuvox51_T8d3pSHcYRtIbl06TT9XBssNbbDxIIf0CAJgev5NRZgN8nPUhNJkeahsPTnjU8eiYMU66jVgvrNK4_wYNS6Bl2MZNNUzL4WqvGv8nrY0gZTXU8niyvOxypg6aSbSeZqauljUOOF5goiD8V2T3rn02EiYYjk8_fZb2Ea4r3mG77Al5379Fj6ymc4j0GhuNn_B91GT5HMVSApoqr6hp88fzzUvH8teadxG92pVtagFsqA7W17l" alt="Harsh Sawant" class="img-fluid rounded-4 grayscale hover-grayscale-0 w-100 object-fit-cover">
+                            </div>
+                        </div>
+                        <div class="floating-badge">
+                            <div class="d-flex align-items-center gap-2 mb-1">
+                                <span class="material-symbols-outlined text-primary-custom">terminal</span>
+                                <span class="font-mono-custom text-primary-custom fs-6">System.status</span>
+                            </div>
+                            <div class="font-mono-custom text-secondary fs-6">Ready to Build &lt;/&gt;</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 position-relative">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-12 col-md-5 reveal-on-scroll">
+                    <span class="section-tag">THE ENGINEER</span>
+                    <h2 class="section-title display-5 mt-2 mb-4">Professional Profile</h2>
+                    <div class="section-accent-line mb-4"></div>
+                    <div class="glass-card p-4">
+                        <h3 class="h4 text-primary-custom mb-3 font-mono-custom d-flex align-items-center gap-2">
+                            <span class="material-symbols-outlined">school</span> Education
+                        </h3>
+                        <div class="mb-4">
+                            <h4 class="h6 text-white mb-1">MCA (Master of Computer Applications)</h4>
+                            <p class="small text-secondary mb-0">Advanced computational systems & software engineering.</p>
+                        </div>
+                        <div>
+                            <h4 class="h6 text-white mb-1">Bachelor of Commerce IT</h4>
+                            <p class="small text-secondary mb-0">Intersection of business logic and information technology.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-7 reveal-on-scroll">
+                    <div class="glass-card p-4 p-md-5">
+                        <h3 class="h4 text-white mb-4 d-flex align-items-center gap-2">
+                            <span class="material-symbols-outlined text-primary-custom">target</span> Career Objective
+                        </h3>
+                        <p class="lead text-on-surface-variant mb-5">
+                            Passionate about architecting scalable digital solutions that bridge the gap between complex backend systems and intuitive frontend experiences. I aim to leverage my expertise in modern JavaScript frameworks and AI-assisted workflows to build high-performance applications that solve real-world problems.
+                        </p>
+                        <div class="row g-4 border-top border-secondary-subtle pt-4">
+                            <div class="col-6">
+                                <div class="text-primary-custom display-4 fw-bold">2+</div>
+                                <span class="font-mono-custom text-secondary uppercase fs-6">Years Experience</span>
+                            </div>
+                            <div class="col-6">
+                                <div class="text-primary-custom display-4 fw-bold">15+</div>
+                                <span class="font-mono-custom text-secondary uppercase fs-6">Projects Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5 position-relative">
+        <div class="container py-5">
+            <div class="text-center mb-5 reveal-on-scroll">
+                <span class="section-tag">TECHNICAL ARSENAL</span>
+                <h2 class="section-title display-5 mt-2">Skillset & Expertise</h2>
+                <div class="section-accent-line mx-auto mt-3"></div>
+            </div>
+            <div class="row g-4">
+                <!-- Frontend -->
+                <div class="col-12 col-sm-6 col-lg-3 reveal-on-scroll">
+                    <div class="glass-card p-4 h-100">
+                        <div class="d-flex align-items-center justify-content-center bg-primary-glow rounded-3 p-3 mb-4 w-fit-content">
+                            <span class="material-symbols-outlined text-primary-custom">layers</span>
+                        </div>
+                        <h3 class="h5 text-white mb-4">Frontend</h3>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-chip featured">React.js</span>
+                            <span class="skill-chip">JavaScript</span>
+                            <span class="skill-chip">CSS3</span>
+                            <span class="skill-chip">Bootstrap</span>
+                            <span class="skill-chip">HTML5</span>
+                            <span class="skill-chip">Redux</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Backend -->
+                <div class="col-12 col-sm-6 col-lg-3 reveal-on-scroll">
+                    <div class="glass-card p-4 h-100">
+                        <div class="d-flex align-items-center justify-content-center bg-primary-glow rounded-3 p-3 mb-4 w-fit-content">
+                            <span class="material-symbols-outlined text-primary-custom">database</span>
+                        </div>
+                        <h3 class="h5 text-white mb-4">Backend</h3>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-chip featured">Node.js</span>
+                            <span class="skill-chip">Express.js</span>
+                            <span class="skill-chip">REST APIs</span>
+                            <span class="skill-chip">Auth0</span>
+                            <span class="skill-chip">JWT</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Database -->
+                <div class="col-12 col-sm-6 col-lg-3 reveal-on-scroll">
+                    <div class="glass-card p-4 h-100">
+                        <div class="d-flex align-items-center justify-content-center bg-primary-glow rounded-3 p-3 mb-4 w-fit-content">
+                            <span class="material-symbols-outlined text-primary-custom">storage</span>
+                        </div>
+                        <h3 class="h5 text-white mb-4">Databases</h3>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-chip featured">PostgreSQL</span>
+                            <span class="skill-chip">MySQL</span>
+                            <span class="skill-chip">MongoDB</span>
+                            <span class="skill-chip">Redis</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tools & AI -->
+                <div class="col-12 col-sm-6 col-lg-3 reveal-on-scroll">
+                    <div class="glass-card p-4 h-100">
+                        <div class="d-flex align-items-center justify-content-center bg-primary-glow rounded-3 p-3 mb-4 w-fit-content">
+                            <span class="material-symbols-outlined text-primary-custom">smart_toy</span>
+                        </div>
+                        <h3 class="h5 text-white mb-4">AI & Tools</h3>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-chip featured">Cursor</span>
+                            <span class="skill-chip">Claude Code</span>
+                            <span class="skill-chip">GitHub Copilot</span>
+                            <span class="skill-chip">Git & GitHub</span>
+                            <span class="skill-chip">Docker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selected Projects Section -->
+    <section id="projects" class="py-5 position-relative">
+        <div class="container py-5">
+            <div class="flex-col mb-5 reveal-on-scroll">
+                <span class="section-tag">PORTFOLIO</span>
+                <h2 class="section-title display-5 mt-2">Selected Projects</h2>
+                <div class="section-accent-line mt-3"></div>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Project 1: Featured AI Chat App -->
+                <div class="col-12 reveal-on-scroll">
+                    <div class="glass-card overflow-hidden">
+                        <div class="row g-0">
+                            <div class="col-12 col-md-6 project-img-container">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXQnc8pMzHyXWR-XkzWiyaq1dODSzb2869pFoGgzLIxOsq9kvRl0mweJ05DLgc5RNQSfkqnB0g4NnS9lXKHCf_fqJYpfXkauYwaqtstTSsKzm6AUECmNuju3nspqs53nuKOdzlyKcYlL-cOc1xoeqKQNPR5taorkctKpE5eEX0oyPVpelv2AFQq8PG4ZSDrGsAgcWxFuMvP3_lDF_7DUi6JNjcsqTvhRmjnlJU0AcadunaJmKpW023fANHW3AwI3T16nJj_lqBP-93" alt="AI Chat App" class="img-fluid w-100 h-100 object-fit-cover min-h-300">
+                            </div>
+                            <div class="col-12 col-md-6 p-4 p-md-5 d-flex flex-col justify-content-center">
+                                <div class="d-flex flex-wrap gap-2 mb-3">
+                                    <span class="skill-chip featured">Next.js</span>
+                                    <span class="skill-chip">OpenAI API</span>
+                                    <span class="skill-chip">TypeScript</span>
+                                </div>
+                                <h3 class="h3 text-white mb-3">AI Chat Application</h3>
+                                <p class="text-on-surface-variant mb-4">
+                                    A sophisticated real-time chat interface leveraging Large Language Models to provide intelligent conversational experiences. Features include streaming responses, message history persistence, and context-aware interactions.
+                                </p>
+                                <div class="d-flex gap-3">
+                                    <a href="#" class="btn btn-primary-custom d-inline-flex align-items-center gap-2">
+                                        <span class="material-symbols-outlined fs-6">rocket_launch</span> Demo
+                                    </a>
+                                    <a href="#" class="btn btn-secondary-custom d-inline-flex align-items-center gap-2">
+                                        <span class="material-symbols-outlined fs-6">code</span> Code
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: E-Commerce -->
+                <div class="col-12 col-md-6 reveal-on-scroll">
+                    <div class="glass-card overflow-hidden h-100 d-flex flex-column">
+                        <div class="project-img-container h-250">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYfQAKr6hUo-GIX56R9jubXvLvsM8C5zYt6L0tZyJPutKuwzMLQCwbGKHvgwycKKf89xr5fFvO9U2jfW8l-Brcd278QhUbtxCYlIe7bLT26AreV1d2USwXupZOGJPSxaluvIpeqgOx-7j1e3dMRircaSxIQ_OfR3zlQhoLa3_QDjk8tIB2vZCjoxBsiamt-mrpZceTr8vIfVG2T3KbvX8AdL5J408mu_zyD_nozuzUHPuh5DsATocdo_CDPL0jJ9wILqLhrVJhE-p2" alt="E-Commerce Website" class="img-fluid w-100 h-100 object-fit-cover">
+                        </div>
+                        <div class="p-4 p-md-5 d-flex flex-column flex-grow-1">
+                            <div class="d-flex flex-wrap gap-2 mb-3">
+                                <span class="skill-chip">React</span>
+                                <span class="skill-chip">Node.js</span>
+                                <span class="skill-chip">MongoDB</span>
+                            </div>
+                            <h3 class="h4 text-white mb-3">Full Stack E-Commerce</h3>
+                            <p class="text-on-surface-variant flex-grow-1">
+                                Comprehensive online shopping platform with secure authentication, dynamic product filtering, and integrated payment gateway.
+                            </p>
+                            <div class="d-flex gap-3 mt-4">
+                                <a href="#" class="btn btn-primary-custom btn-sm d-inline-flex align-items-center gap-2">
+                                    Demo <span class="material-symbols-outlined fs-6">arrow_outward</span>
+                                </a>
+                                <a href="#" class="btn btn-secondary-custom btn-sm d-inline-flex align-items-center gap-2">
+                                    Code <span class="material-symbols-outlined fs-6">code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Task Management -->
+                <div class="col-12 col-md-6 reveal-on-scroll">
+                    <div class="glass-card overflow-hidden h-100 d-flex flex-column">
+                        <div class="project-img-container h-250">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn12-ZhjcvpbyD8xINmnusRq5I_LDH0IBk_ZfRqxAovBgdJ2v4UApokeiCzU81w4uf9hCjuohRHFuDbN_NQ89BQCPnNpdL4khxPqTvQQoyvzg_6I30ZpNEW9Wnzts24dvJOnodOT0XvkjQhJ4q-K5MUyxMI0IJBAU3I1x1_HyMwESXGIjWbC7hYYiTVYbyV4C8Qi3Nfa8iVisRbCwr0G-Y9N6ZGJMLDBMMztGWXe5VngGdO61bOMqi8QLeqn-1YdlnvmeW39Rv3ZG9" alt="Kanban App" class="img-fluid w-100 h-100 object-fit-cover">
+                        </div>
+                        <div class="p-4 p-md-5 d-flex flex-column flex-grow-1">
+                            <div class="d-flex flex-wrap gap-2 mb-3">
+                                <span class="skill-chip">Vue.js</span>
+                                <span class="skill-chip">Firebase</span>
+                                <span class="skill-chip">Tailwind</span>
+                            </div>
+                            <h3 class="h4 text-white mb-3">Task Management App</h3>
+                            <p class="text-on-surface-variant flex-grow-1">
+                                A high-performance productivity tool for teams, featuring Kanban boards, deadline tracking, and collaborative workspaces.
+                            </p>
+                            <div class="d-flex gap-3 mt-4">
+                                <a href="#" class="btn btn-primary-custom btn-sm d-inline-flex align-items-center gap-2">
+                                    Demo <span class="material-symbols-outlined fs-6">arrow_outward</span>
+                                </a>
+                                <a href="#" class="btn btn-secondary-custom btn-sm d-inline-flex align-items-center gap-2">
+                                    Code <span class="material-symbols-outlined fs-6">code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-5 position-relative">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-12 col-md-4 reveal-on-scroll">
+                    <span class="section-tag">PROFESSIONAL JOURNEY</span>
+                    <h2 class="section-title display-5 mt-2 mb-4">Experience</h2>
+                    <div class="section-accent-line mb-4"></div>
+                    <div class="glass-card p-4 border-start border-primary border-4">
+                        <h3 class="h4 text-primary-custom mb-2">Fresher</h3>
+                        <p class="text-secondary small italic leading-relaxed mb-0">
+                            "Actively seeking Full Stack Developer opportunities while building real-world projects and mastering modern architecture patterns."
+                        </p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-8 reveal-on-scroll">
+                    <div class="glass-card p-4 p-md-5 position-relative">
+                        <h3 class="h4 text-white mb-5 d-flex align-items-center gap-3">
+                            <span class="material-symbols-outlined text-primary-custom">terminal</span> Technical Focus
+                        </h3>
+                        <div class="row g-4">
+                            <div class="col-12 col-sm-6">
+                                <h4 class="text-primary-custom h6 fw-bold">Full Stack Development</h4>
+                                <p class="text-secondary small">Architecture of scalable web applications using the MERN stack and modern frameworks.</p>
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <h4 class="text-primary-custom h6 fw-bold">API Engineering</h4>
+                                <p class="text-secondary small">Designing RESTful and GraphQL services with robust authentication and performance.</p>
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <h4 class="text-primary-custom h6 fw-bold">Cloud Deployment</h4>
+                                <p class="text-secondary small">CI/CD pipelines, containerization with Docker, and cloud hosting on AWS/Vercel.</p>
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <h4 class="text-primary-custom h6 fw-bold">UI/UX Design</h4>
+                                <p class="text-secondary small">Creating intuitive, accessible interfaces with a focus on glassmorphism and responsiveness.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-5 position-relative">
+        <div class="container py-5">
+            <div class="text-center mb-5 reveal-on-scroll">
+                <span class="section-tag">ACADEMIC BACKGROUND</span>
+                <h2 class="section-title display-5 mt-2">Education Timeline</h2>
+                <div class="section-accent-line mx-auto mt-3"></div>
+            </div>
+
+            <div class="timeline-container max-w-4xl mx-auto">
+                <div class="timeline-line"></div>
+
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="row">
+                        <div class="col-12 col-md-6 timeline-item-left">
+                            <div class="glass-card p-4 d-inline-block w-100">
+                                <span class="font-mono-custom text-primary-custom fw-bold small mb-1 d-block">Expected 2025</span>
+                                <h3 class="h5 text-white mb-1">MCA</h3>
+                                <p class="text-secondary small mb-0">Master of Computer Applications</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 timeline-item-right d-none d-md-block"></div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="row">
+                        <div class="col-12 col-md-6 timeline-item-left d-none d-md-block"></div>
+                        <div class="col-12 col-md-6 timeline-item-right">
+                            <div class="glass-card p-4 d-inline-block w-100">
+                                <span class="font-mono-custom text-primary-custom fw-bold small mb-1 d-block">2023</span>
+                                <h3 class="h5 text-white mb-1">B.Com (IT)</h3>
+                                <p class="text-secondary small mb-0">Bachelor of Commerce in Information Technology</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="row">
+                        <div class="col-12 col-md-6 timeline-item-left">
+                            <div class="glass-card p-4 d-inline-block w-100">
+                                <span class="font-mono-custom text-primary-custom fw-bold small mb-1 d-block">2020</span>
+                                <h3 class="h5 text-white mb-1">HSC</h3>
+                                <p class="text-secondary small mb-0">Higher Secondary Certificate</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 timeline-item-right d-none d-md-block"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Footprint / Bento Section -->
+    <section id="footprint" class="py-5 position-relative">
+        <div class="container py-5">
+            <div class="flex-col mb-5 reveal-on-scroll">
+                <span class="section-tag">ECOSYSTEM</span>
+                <h2 class="section-title display-5 mt-2">Technical Footprint</h2>
+                <div class="section-accent-line mt-3"></div>
+            </div>
+
+            <div class="row g-4 reveal-on-scroll">
+                <!-- Contributions Bento -->
+                <div class="col-12 col-md-8">
+                    <div class="glass-card p-4 p-md-5 h-100 d-flex flex-column justify-content-between">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <div>
+                                <h3 class="h4 text-white">Contribution Stream</h3>
+                                <p class="text-secondary small mt-1">Activity tracking for the last 365 days.</p>
+                            </div>
+                            <span class="material-symbols-outlined text-primary-custom display-6">database</span>
+                        </div>
+                        <div class="bar-chart-container py-3">
+                            <div class="chart-bar" style="height: 40%"></div>
+                            <div class="chart-bar" style="height: 55%"></div>
+                            <div class="chart-bar" style="height: 80%"></div>
+                            <div class="chart-bar" style="height: 50%"></div>
+                            <div class="chart-bar" style="height: 95%"></div>
+                            <div class="chart-bar" style="height: 60%"></div>
+                            <div class="chart-bar" style="height: 100%"></div>
+                            <div class="chart-bar" style="height: 35%"></div>
+                            <div class="chart-bar" style="height: 70%"></div>
+                            <div class="chart-bar" style="height: 65%"></div>
+                            <div class="chart-bar" style="height: 25%"></div>
+                            <div class="chart-bar" style="height: 85%"></div>
+                            <div class="chart-bar" style="height: 50%"></div>
+                            <div class="chart-bar" style="height: 95%"></div>
+                            <div class="chart-bar" style="height: 40%"></div>
+                            <div class="chart-bar" style="height: 75%"></div>
+                            <div class="chart-bar" style="height: 35%"></div>
+                            <div class="chart-bar" style="height: 90%"></div>
+                            <div class="chart-bar" style="height: 60%"></div>
+                            <div class="chart-bar" style="height: 55%"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Languages Bento -->
+                <div class="col-12 col-md-4">
+                    <div class="glass-card p-4 p-md-5 h-100">
+                        <h3 class="h4 text-white mb-4">Linguistic Stack</h3>
+                        <div class="space-y-4 d-flex flex-column gap-3">
+                            <div>
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="font-mono-custom text-white small">TypeScript / JS</span>
+                                    <span class="font-mono-custom text-primary-custom small">62%</span>
+                                </div>
+                                <div class="progress-container-custom">
+                                    <div class="progress-bar-custom" data-value="62"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="font-mono-custom text-white small">Python</span>
+                                    <span class="font-mono-custom text-primary-custom small">24%</span>
+                                </div>
+                                <div class="progress-container-custom">
+                                    <div class="progress-bar-custom" data-value="24"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="font-mono-custom text-white small">SQL / Database</span>
+                                    <span class="font-mono-custom text-primary-custom small">14%</span>
+                                </div>
+                                <div class="progress-container-custom">
+                                    <div class="progress-bar-custom" data-value="14"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Strengths Bento -->
+                <div class="col-12">
+                    <div class="glass-card p-4 p-md-5">
+                        <div class="row g-4">
+                            <div class="col-12 col-md-5 border-end border-secondary-subtle">
+                                <div class="d-flex align-items-center gap-3 mb-3">
+                                    <span class="material-symbols-outlined text-primary-custom fs-4">bolt</span>
+                                    <span class="h4 text-white mb-0">Consistency</span>
+                                </div>
+                                <div class="d-flex align-items-baseline gap-2">
+                                    <span class="display-4 fw-bold text-primary-custom">128</span>
+                                    <span class="text-secondary font-mono-custom fs-6 uppercase">DAY STREAK</span>
+                                </div>
+                                <p class="text-secondary small mt-3 mb-0">Consistency in architecture and deployment is the foundation of robust engineering.</p>
+                            </div>
+                            <div class="col-12 col-md-7 ps-md-4">
+                                <h4 class="font-mono-custom text-primary-custom fs-6 uppercase mb-4">ENGINEERING STRENGTHS</h4>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="skill-chip featured">Problem Solving</span>
+                                    <span class="skill-chip">Logical Thinking</span>
+                                    <span class="skill-chip">Team Collaboration</span>
+                                    <span class="skill-chip">Fast Learner</span>
+                                    <span class="skill-chip">AI-assisted Workflows</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credentials / Certifications Section -->
+    <section id="certificates" class="py-5 position-relative">
+        <div class="container py-5">
+            <div class="flex-col mb-5 reveal-on-scroll">
+                <span class="section-tag">CREDENTIALS</span>
+                <h2 class="section-title display-5 mt-2">Verified Expertise</h2>
+                <div class="section-accent-line mt-3"></div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Cert 1 -->
+                <div class="col-12 col-md-4 reveal-on-scroll">
+                    <div class="glass-card overflow-hidden h-100 d-flex flex-column">
+                        <div class="project-img-container h-200">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrMI_R4x5GNmgoy2E8ZkSS4yTVLX33m80VFFVZgjDtsB-QykV0ob0W1TcjZwFZ6LHQ5zJuVqMhhy2IjD0s_vUbGx7Mnc-YhlJJhvSg9LjS6c4WgWwRFmi5JWU4390ujz3CQWDYIP5t1-Gk06q_3svkEyLeLZrlYqlcVoUDZppZsmXwOUmqQ4ZvPNa2yTppiKQjIQcdChQ8-fsw3CcKmsQickr6_MyRuhtnfNkc1n2eN1fO1K2Uy_DqACXR8MT6nniobCl111nCyKry" alt="AWS Solutions Architect" class="img-fluid w-100 h-100 object-fit-cover">
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="font-mono-custom text-primary-custom small">AWS</span>
+                                <span class="material-symbols-outlined text-secondary fs-6">verified</span>
+                            </div>
+                            <h3 class="h5 text-white mb-2">Solutions Architect Associate</h3>
+                            <p class="text-secondary small flex-grow-1">Advanced training in designing distributed systems and highly scalable cloud architectures.</p>
+                            <a href="#" class="text-primary-custom font-mono-custom small text-decoration-none mt-3 d-inline-flex align-items-center gap-1">
+                                VIEW VERIFICATION <span class="material-symbols-outlined fs-6">open_in_new</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="col-12 col-md-4 reveal-on-scroll">
+                    <div class="glass-card overflow-hidden h-100 d-flex flex-column">
+                        <div class="project-img-container h-200">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6clJCSwfCNBhu9EMXy3jJoWC_15gBKc64Y-YT9gnI4mgJ_hCrpMdArkqGG2gSk_IptX6iEwcxnAGaMnvQeCOU14sL9RI9nFBXc75MQ5e4BD7vOn6UoJ67vYntDrMsGLSX2vKNL9uKp3pgSWUTqBLSr2BgzAZoAmQYa7heAXkoZU7trJdEBuVFE6u6qDg7OJ70pHmZAzsx2SYhmXgWtOqn1-OM0WXPTZyeKV9YiMCOVWDY7cbKM7OGCD2PWg3zHRYx38IHEtOUwWFS" alt="Meta Full Stack Certificate" class="img-fluid w-100 h-100 object-fit-cover">
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="font-mono-custom text-primary-custom small">META</span>
+                                <span class="material-symbols-outlined text-secondary fs-6">verified</span>
+                            </div>
+                            <h3 class="h5 text-white mb-2">Full Stack Engineering</h3>
+                            <p class="text-secondary small flex-grow-1">Comprehensive certification covering modern front-end frameworks and robust back-end systems.</p>
+                            <a href="#" class="text-primary-custom font-mono-custom small text-decoration-none mt-3 d-inline-flex align-items-center gap-1">
+                                VIEW VERIFICATION <span class="material-symbols-outlined fs-6">open_in_new</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="col-12 col-md-4 reveal-on-scroll">
+                    <div class="glass-card overflow-hidden h-100 d-flex flex-column">
+                        <div class="project-img-container h-200">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-DjQK-Q8A4ursnXn3YyY_-T3hENN4lRrbb3X-XT-p_0HQ8VSdkK8R_sH1CZVo4sv0NZZmocJ6GvmRxU258m0rdfoBJ-e9nZuitEOj9tDDR4EDiZswI7KmoZd7Qbw6kFMNDSSYb-0cfsYCQnxfE0v4UGDG6SlqzPjH5O1_PfMwW5j5AEgaoFVW70hEqMbnoDNQiSIIQ_3uHB_W3DtsvpRrb7jmC1pTZhx3qM9YzsKhqW4ifyhbGaq8uG3UTIepHyLBJy5N36OQP5vF" alt="Google Cybersecurity Certificate" class="img-fluid w-100 h-100 object-fit-cover">
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="font-mono-custom text-primary-custom small">GOOGLE</span>
+                                <span class="material-symbols-outlined text-secondary fs-6">verified</span>
+                            </div>
+                            <h3 class="h5 text-white mb-2">Cybersecurity Professional</h3>
+                            <p class="text-secondary small flex-grow-1">Focus on threat detection, identity management, and securing cloud-native applications.</p>
+                            <a href="#" class="text-primary-custom font-mono-custom small text-decoration-none mt-3 d-inline-flex align-items-center gap-1">
+                                VIEW VERIFICATION <span class="material-symbols-outlined fs-6">open_in_new</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 position-relative">
+        <div class="container py-5">
+            <div class="glass-card p-4 p-md-5 reveal-on-scroll">
+                <div class="row g-5 align-items-center">
+                    <div class="col-12 col-lg-6">
+                        <span class="section-tag">LET'S CONNECT</span>
+                        <h2 class="section-title display-5 mt-2 mb-4">Ready to Build the Future?</h2>
+                        <p class="lead text-secondary mb-5">
+                            I am currently available for new opportunities and high-impact collaborations. Whether you have a question or just want to say hi, feel free to drop a message.
+                        </p>
+                        
+                        <div class="d-flex flex-column gap-4">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="d-flex align-items-center justify-content-center bg-primary-glow rounded-3 p-3 text-primary-custom">
+                                    <span class="material-symbols-outlined">mail</span>
+                                </div>
+                                <div>
+                                    <div class="font-mono-custom text-secondary uppercase fs-7">EMAIL ME</div>
+                                    <a href="mailto:hello@harsh.dev" class="h5 text-white text-decoration-none hover-text-primary">hello@harsh.dev</a>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="d-flex align-items-center justify-content-center bg-primary-glow rounded-3 p-3 text-primary-custom">
+                                    <span class="material-symbols-outlined">call</span>
+                                </div>
+                                <div>
+                                    <div class="font-mono-custom text-secondary uppercase fs-7">CALL ME</div>
+                                    <a href="tel:+1234567890" class="h5 text-white text-decoration-none hover-text-primary">+1 (234) 567-890</a>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="d-flex align-items-center justify-content-center bg-primary-glow rounded-3 p-3 text-primary-custom">
+                                    <span class="material-symbols-outlined">location_on</span>
+                                </div>
+                                <div>
+                                    <div class="font-mono-custom text-secondary uppercase fs-7">LOCATION</div>
+                                    <span class="h5 text-white">San Francisco, CA</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 col-lg-6">
+                        <div class="glass-card p-4 p-md-5 bg-dark-opacity">
+                            <form class="contact-form d-flex flex-column gap-4">
+                                <div class="d-flex flex-column gap-2">
+                                    <label class="font-mono-custom text-secondary fs-7">FULL NAME</label>
+                                    <input type="text" class="form-input-custom" placeholder="John Doe" required>
+                                </div>
+                                <div class="d-flex flex-column gap-2">
+                                    <label class="font-mono-custom text-secondary fs-7">EMAIL ADDRESS</label>
+                                    <input type="email" class="form-input-custom" placeholder="john@example.com" required>
+                                </div>
+                                <div class="d-flex flex-column gap-2">
+                                    <label class="font-mono-custom text-secondary fs-7">MESSAGE</label>
+                                    <textarea class="form-input-custom" rows="4" placeholder="How can I help you?" required></textarea>
+                                </div>
+                                <button type="button" class="btn btn-primary-custom w-100 py-3 submit-btn d-flex align-items-center justify-content-center gap-2">
+                                    SEND TRANSMISSION <span class="material-symbols-outlined fs-5">send</span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 border-top border-secondary-subtle">
+        <div class="container">
+            <div class="row align-items-center gy-4">
+                <div class="col-12 col-md-6 text-center text-md-start">
+                    <span class="font-mono-custom text-primary-custom fw-bold mb-2 d-block">HARSH SAWANT</span>
+                    <p class="text-secondary small mb-0">© 2026 Harsh Sawant. Engineered for performance.</p>
+                </div>
+                <div class="col-12 col-md-6 text-center text-md-end">
+                    <div class="d-flex justify-content-center justify-content-md-end gap-4">
+                        <a href="#" class="font-mono-custom text-secondary text-decoration-none hover-text-primary small">LinkedIn</a>
+                        <a href="#" class="font-mono-custom text-secondary text-decoration-none hover-text-primary small">GitHub</a>
+                        <a href="#" class="font-mono-custom text-secondary text-decoration-none hover-text-primary small">Source</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    <!-- Custom Script file -->
+    <script src="app.js"></script>
+</body>
+</html>
